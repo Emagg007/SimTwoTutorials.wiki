@@ -111,4 +111,61 @@ On the same folder you can save various tracks. To load a specific one, you must
 
 
 ### 5. Robot editor overview
+A robot in SimTwo is composed by a system of rigid bodies, electric motors and propellers. The dynamics related to each of the components is simulated based on their physical properties like:
+* Shape
+* Mass and moment of inertia 
+* Forces from friction between the bodies
+* Elasticity
 
+Certain typical articulations (axis, universal joints and rail) are explicitly defined and can be linked to an actuator and sensors.
+
+SimTwo is a realistic simulation environment where it is possible to implement the following types of robots:
+* Mobile robots with different combinations
+  - Differential 
+  - With omnidirectional wheels
+ * Manipulators
+ * Quadrupeds
+ * Humanoids
+ * Other types of terrestrial robot which can be described by a combination of rotating articulations and classical wheels/omnidirectional
+ * Vehicles lighter than air or without propellers for propulsion 
+
+There are various layers in SimTwo which allow to define the robot and are available in the Robot tab (as shown on the figure below).
+
+![tutorial1_14](https://user-images.githubusercontent.com/42267719/45426595-90780580-b694-11e8-992d-307b8a465f8e.PNG)
+
+**AVG Robot used in Tutorials 2 and 3**
+
+**Step 1:** Robot shapes - This is made out of combining basic shapes together, as illustrated below. The “AVG” robot is a combination between cylinders and parallelepipeds. 
+
+![tutorial1_15](https://user-images.githubusercontent.com/42267719/45426652-ba312c80-b694-11e8-85c1-8b321bf4be3b.PNG)
+
+![tutorial1_16](https://user-images.githubusercontent.com/42267719/45426669-c9b07580-b694-11e8-91c5-2f8d37370bdc.PNG)
+
+These robot shapes is defined under the '<Solids>' section of the code (Refer to Annex I)
+
+**Step 2:** The robot dimensions are defined separately by variables, inside the “<defines>” section
+of the code. To make it easier to edit the robot (Refer to Annex I).
+
+**Step 3:** Shells - Define where the robot servo is and in the special case of this robot, a special
+“slide pad” for the caster pole, this will give this shape almost no resistance as it is supposed to
+only be for balancing the robot shape (as mentioned above).
+
+**Step 4:** Joints & articulations - These are defined in the '<articulations>' section of the code (Refer to Annex I), and include the motor position, which is inside the wheels.
+The black joint below keeps the wheels together, preventing them from falling to the side of the body. The motors are inside the wheels (as defined in the code).
+There is a hinge which connects the Caster pole to the grey base plate.
+
+![tutorial1_17](https://user-images.githubusercontent.com/42267719/45426776-0f6d3e00-b695-11e8-9f5a-f2424c99503c.PNG)
+
+**Step 5:** Sensors - The type of sensor used on this robot are “floorline” sensors. This section of the code defines the type of sensors, how many and what their layout is. This example there are 2 rows of 6 sensors (as show in the figure below). Their parameters are set as variables which are defined in the code for section 2.
+
+![tutorial1_18](https://user-images.githubusercontent.com/42267719/45426836-37f53800-b695-11e8-85b6-585c5a366dbc.PNG)
+
+
+### Annex I
+![tutorial1_a1](https://user-images.githubusercontent.com/42267719/45427096-f44efe00-b695-11e8-83bb-614a409f51f1.PNG)
+![tutorial1_a2](https://user-images.githubusercontent.com/42267719/45427102-fa44df00-b695-11e8-8572-82263b8d7293.PNG)
+![tutorial1_a3](https://user-images.githubusercontent.com/42267719/45427110-fe70fc80-b695-11e8-8345-9ce36b338720.PNG)
+![tutorial1_a4](https://user-images.githubusercontent.com/42267719/45427115-00d35680-b696-11e8-80ab-e9e78af64d99.PNG)
+![tutorial1_a5](https://user-images.githubusercontent.com/42267719/45427124-0630a100-b696-11e8-8fa4-9831caa843b1.PNG)
+![tutorial1_a6](https://user-images.githubusercontent.com/42267719/45427133-0af55500-b696-11e8-93bb-79eecdefebaf.PNG)
+![tutorial1_a7](https://user-images.githubusercontent.com/42267719/45427162-15175380-b696-11e8-8f67-3c495d417ec0.PNG)

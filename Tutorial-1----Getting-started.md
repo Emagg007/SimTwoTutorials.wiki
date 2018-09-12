@@ -44,3 +44,7 @@ Each scene is contained in a folder, with the robot being used. Whenever creatin
 ![tutorial1_3](https://user-images.githubusercontent.com/42267719/45424083-4e979100-b68d-11e8-8250-477bec839b3b.PNG)
 
 It is also possible to have multiple tracks and robots in the same folder, in which case you should make sure in each of the editors the correct name is being called - this is explained in section 3.
+
+### 3. Scene editor
+
+

@@ -47,4 +47,68 @@ It is also possible to have multiple tracks and robots in the same folder, in wh
 
 ### 3. Scene editor
 
+Link to XML structure explanation: https://www.w3schools.com/xml/default.asp
+
+Before editing a scene or track its important to take into account the following information.
+A scene is a combination of the robot, track, things and obstacles defined for it, as demonstrated in the figure below.
+
+![tutorial1_4](https://user-images.githubusercontent.com/42267719/45425520-84d70f80-b691-11e8-81f3-849c847aad48.PNG)
+
+For each object it is necessary to define the following properties:
+ * ID (Identifier)
+ * size (in x, y and z, units in meters)
+ * pod (Position of the centre of mass in x, y and z, unit in meters)
+ * rot_deg (orientation for each axis x, y and z, in degrees)
+ * color_rgb (color based on the rgb system, for each R, G and B in 8 bit)
+ * mass (object mass in Kg)
+
+The basic types of objects are:
+ * cuboid (parallelepiped)
+ * cylinder (cylinder)
+ * sphere
+ * belt
+ * sensor (e.g. infra-red distance sensor)
+
+![tutorial1_5](https://user-images.githubusercontent.com/42267719/45425603-c36cca00-b691-11e8-9c95-6d86692bdb5a.PNG)
+
+
+### 4. Track editor
+
+Editing a track follows a cyclical order:
+
+![tutorial1_6](https://user-images.githubusercontent.com/42267719/45425681-fe6efd80-b691-11e8-9d6d-825132fb617b.PNG)
+
+**Step 1:** Make sure you have a copy of the base track you want to edit (unless starting one from scratch). You can edit the name after copying.
+As mentioned in section 2.
+![tutorial1_7](https://user-images.githubusercontent.com/42267719/45425738-2a8a7e80-b692-11e8-94fd-6f7b21539baf.PNG)
+
+**Step 2:** Launch SimTwo. This will open the last used Scene.
+![tutorial1_8](https://user-images.githubusercontent.com/42267719/45425764-3a09c780-b692-11e8-86a5-6b6b0287fd69.PNG)
+
+**Step 3:** On the “Scene” editor window select “change”, which will open a new window (“Choose scene”) and then select the scene (in this example is the copy).
+
+![tutorial1_9](https://user-images.githubusercontent.com/42267719/45425805-5443a580-b692-11e8-8747-d6d41c32db65.PNG)
+
+**Step 4:** Creating a circle.
+
+_Note:_ The track and objects are located along the y and x axis coordinates. While the z axis give the hight of objects (used for example, for defining robot sections or objects hight). Each square on the plane is 1 unit (1 meter).
+
+![tutorial1_10](https://user-images.githubusercontent.com/42267719/45425838-66254880-b692-11e8-9302-d5bdf4474358.PNG)
+
+The circle is made out of 2 arcs centred in (0,0) and out of angle 180 degrees (See figure above on the left). Parameters of the arc are the line, which requires you to define the inner and outer radius so the track can be seen. The track is defined between the `track>` and `/track>`.
+
+![tutorial1_11](https://user-images.githubusercontent.com/42267719/45426001-d59b3800-b692-11e8-893f-835e2d56bf35.PNG)
+
+**Step 5:**  Every time changes are made, to see it is necessary “Rebuild scene” and SmTwo will close and reload with the changes. This will however overwrite the opened file (hence the reference in step 1 to make a copy).
+
+![tutorial1_12](https://user-images.githubusercontent.com/42267719/45426078-1430f280-b693-11e8-9c6c-4183b3015d30.PNG)
+
+
+**Step 6:** Creating more complex tracks like. 
+On the same folder you can save various tracks. To load a specific one, you must know what you called it and define it in the “scene.xml” page in the XML Scene editor window. Every time this is change you are required to “rebuild” (step 5).
+
+![tutorial1_13](https://user-images.githubusercontent.com/42267719/45426161-5e19d880-b693-11e8-9e77-a8ec74eb2ac1.PNG)
+
+
+### 5. Robot editor overview
 

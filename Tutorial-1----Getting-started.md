@@ -3,7 +3,7 @@
 
 ## Tutorial Goal
 
-###By the end of this tutorial you should have successfully:
+### By the end of this tutorial you should have successfully:
 
 * Installed SIMTWO;
 * Know how to organise the files in the SIMTWO structure;

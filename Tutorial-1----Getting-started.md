@@ -15,5 +15,9 @@
 For any improvements, suggestions and further enquiries please contact Prof. Paulo Costa (paco@fe.up.pt) or visit the SimTwo website (Link SimTwo on page 2).
 
 
-##
+### Pdf version
+You can also download the Tutorial PDF version below.
+
+[Tutorial_1_SIMTWO.pdf](https://github.com/RWTH-EBC/AixLib/files/2374994/Tutorial_1_SIMTWO.pdf)
+
 

@@ -101,3 +101,20 @@ Knowing the dimensions it is possible to save the information about the maze in 
 ![tutorial3_p1_16](https://user-images.githubusercontent.com/42267719/45520692-73395900-b7b2-11e8-88c4-d30ef75a4af9.png)
 
 **Step 14:** Control function - generic. Following the same principles explained in Tutorial 2 (including increasing the speed in a stretch).
+![tutorial3_p1_17](https://user-images.githubusercontent.com/42267719/45520733-a845ab80-b7b2-11e8-8517-d78ca4200d38.png)
+
+**Step 15:** “Printing” the code status and information on the Sheet Window.
+Below is an overview of the information sent to the Sheet window, which similar to previous tutorials ( tutorial 2) is meant to help debugging but also to simplify the information output from the running code.
+
+![tutorial3_p1_18](https://user-images.githubusercontent.com/42267719/45520753-c1e6f300-b7b2-11e8-9104-f75e623395ed.PNG)
+
+This is done following the same logic explained in Tutorial 2 (Line Follower). For setting the starting
+position of the robot in the maze, see the code below.
+
+![tutorial3_p1_19](https://user-images.githubusercontent.com/42267719/45520780-d88d4a00-b7b2-11e8-98d7-38523ea8ffaf.png)
+
+**Step 16:** Reset values once robot is stopped (pressing Sheet window push button).
+![tutorial3_p1_20](https://user-images.githubusercontent.com/42267719/45520810-fb1f6300-b7b2-11e8-944c-4728bf961056.PNG)
+
+
+

@@ -50,8 +50,12 @@ Before starting, just a few Pascal language syntax explanations (for further inf
 * Reserved words in Pascal  (“result” is a reserved word in functions of Pascal) 
   - <img width="609" alt="tutorial2_12" src="https://user-images.githubusercontent.com/42267719/45515501-3bc1b100-b7a0-11e8-8749-c1228274d05e.png">
 
-
-
+The motor characteristics are defined in the robot XML file (covered in step 3 in section 5
+of Tutorial 1). This allows the user to change the motor to fit a specific characteristic of a
+real piece of equipment.
+The robot control is done in the “Code Editor” window and is written in Pascal. Some of
+the variable values can be printed on the “Sheet” window, including buttons with
+commands defined in the control editor.
 
 ### 2. Line Follower 1 (simple)
 

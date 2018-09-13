@@ -43,10 +43,12 @@ The working logic of the Line Follower is captured in the figure below, for an e
 
 Before starting, just a few Pascal language syntax explanations (for further information refer to [Link](https://www.tutorialspoint.com/pascal/pascal_basic_syntax.htm))
 * Procedure = Instructions with no return value
-* Function = Procedure with return value    <img width="366" alt="tutorial2_9" src="https://user-images.githubusercontent.com/42267719/45515281-9c042300-b79f-11e8-94f5-800508d8cde0.png">
+* Function = Procedure with return value   
+  - <img width="366" alt="tutorial2_9" src="https://user-images.githubusercontent.com/42267719/45515281-9c042300-b79f-11e8-94f5-800508d8cde0.png">
 * Pascal statements = each statement defines a job for the program. For examples:
   - <img width="322" alt="tutorial2_10" src="https://user-images.githubusercontent.com/42267719/45515377-e2f21880-b79f-11e8-9a33-8a9fd9c9461d.png">
-* Arrays - data structure to declare arrays: <img width="603" alt="tutorial2_11" src="https://user-images.githubusercontent.com/42267719/45515458-1fbe0f80-b7a0-11e8-8c19-dfd69efd7827.png">
+* Arrays - data structure to declare arrays: 
+  - <img width="603" alt="tutorial2_11" src="https://user-images.githubusercontent.com/42267719/45515458-1fbe0f80-b7a0-11e8-8c19-dfd69efd7827.png">
 * Reserved words in Pascal  (“result” is a reserved word in functions of Pascal) 
   - <img width="609" alt="tutorial2_12" src="https://user-images.githubusercontent.com/42267719/45515501-3bc1b100-b7a0-11e8-8749-c1228274d05e.png">
 

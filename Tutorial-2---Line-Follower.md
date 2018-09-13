@@ -57,9 +57,74 @@ The robot control is done in the “Code Editor” window and is written in Pasc
 the variable values can be printed on the “Sheet” window, including buttons with
 commands defined in the control editor.
 
+![tutorial2_13](https://user-images.githubusercontent.com/42267719/45515864-521c3c80-b7a1-11e8-8876-78e62a280aa3.PNG)
+
+
 ### 2. Line Follower 1 (simple)
+
+This is an example of implementation of a simple line follower, to just be able to follow the line during straights and bends.
+
+**Step 1:** Create new folder or, select the robot and track (for further info please refer to Tutorial 1 for this step).
+
+**Step 2:** Define the main robot control structure -“TControl”
+![tutorial2_14](https://user-images.githubusercontent.com/42267719/45516848-572ebb00-b7a4-11e8-9832-c0273d0300ba.png)
+
+**Step 3:** Declare the global variables used (if known. otherwise wile writing the code, fill in this section with the defined variables)
+![tutorial2_15](https://user-images.githubusercontent.com/42267719/45516910-72012f80-b7a4-11e8-820b-dcd6d74f6fbe.png)
+
+**Step 4:** Defining the startRun and Stop Functions. As mentioned in the previous section, in Pascal “Procedure” is a function without a return value.
+![tutorial2_16](https://user-images.githubusercontent.com/42267719/45516993-b8ef2500-b7a4-11e8-95ac-3d66363b179a.png)
+
+“RC” stands for RobotControls (defined in step 1), which is called to set the values for V1 and V2 as zero.
+
+**Step 5:** Interpreting the sensor values, which will be used for the control function.
+Note: For this scenario, although the robot contains 2 rows of 6 sensors, only 1 row is being considered
+
+<img width="542" alt="tutorial2_17" src="https://user-images.githubusercontent.com/42267719/45517028-d45a3000-b7a4-11e8-97f5-a9a9bd5172be.png">
+
+The robot wheel speeds are defined by the RC.V1 and RC.V2 functions at the end of the code. These will set the speed values for V1 and V2, allowing the robot to go straight, rotate or follow a curve, based on the mean value of the sensors (as shown in the figure above).
+
+![tutorial2_18](https://user-images.githubusercontent.com/42267719/45517106-07042880-b7a5-11e8-9e01-9b067adbfb2d.png)
+
+V = 150 and W=-75 are set as standard and are changed by the sensor values, which are calculated as a percentage of these values based on which sensors are active.
+
+**Step 6:** Control function.
+![tutorial2_19](https://user-images.githubusercontent.com/42267719/45517179-36b33080-b7a5-11e8-9a09-f27a85ae4fae.png)
+
+**Step 7:** Instructions
+![tutorial2_20](https://user-images.githubusercontent.com/42267719/45517212-4d598780-b7a5-11e8-8261-bd743d8dbae2.png)
+
+**Step 8:** Defining pressed buttons and printed values on the window sheet.
+![tutorial2_21](https://user-images.githubusercontent.com/42267719/45517246-6b26ec80-b7a5-11e8-8a16-b86ca6969cf5.png)
+
+**Step 9:** Initialisation functions.
+These functions definite the starting conditions for the robot functions, which is “cmStop” and the windows sheet value as “standby”. As described in the comments this is the first function to run. The software allows for more than one robot, but for this example we are only using one robot with number “0” (following the same numbering logic as the sensors).
+
+![tutorial2_22](https://user-images.githubusercontent.com/42267719/45517271-7ed25300-b7a5-11e8-8b99-19c4cb79fb5c.png)
+
+Note: The function “Tcontrols” is defined in such a way that the same “V1” and “V2” variables are changed throughout the whole control code.
 
 
 ### 3. Line Follower 2
 
+The difference from the line Follower 1, are: 
+* 1) Curve tackling improvement/optimisation; 
+* 2) acceleration for straight sections on tracks.
+* 3) 2 Lines of sensors being used (2 x 6)
 
+**Step 1:** Create new folder or, select the robot and track (for further info please refer to Tutorial 1 for this step).
+
+**Setp 2:** Follow the steps in section 2.
+
+**Step 3:** Adapt the sensor information, to use the layout of the 2 lines (2 lines x 6 sensors) - Import both sensor lines information.
+![tutorial2_23](https://user-images.githubusercontent.com/42267719/45517380-e25c8080-b7a5-11e8-8f2a-f177ece4d510.png)
+
+**Step 4:** Adapt the sensor information, to use the layout of the 2 lines (2 lines x 6 sensors) - Calculating a new mean value for the sensors and V1 and V2 speed.
+<img width="556" alt="tutorial2_24" src="https://user-images.githubusercontent.com/42267719/45517383-e6889e00-b7a5-11e8-96f9-9d90e55426bb.png">
+![tutorial2_25](https://user-images.githubusercontent.com/42267719/45517433-061fc680-b7a6-11e8-91fa-b3f9323c3347.png)
+
+ **Step 5:** Improved curve tackle - once a rotation has started the robot will complete it.
+![tutorial2_26](https://user-images.githubusercontent.com/42267719/45517533-5e56c880-b7a6-11e8-8609-c5021b127a24.png)
+
+ **Step 6:** Create a running condition which allows the robot to identify and run faster in stretches.
+![tutorial2_27](https://user-images.githubusercontent.com/42267719/45517536-6151b900-b7a6-11e8-9eb7-7b9e082cd631.png)

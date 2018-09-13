@@ -1,4 +1,4 @@
-# SIMTWO  Tutorial 3 -  ????
+# SIMTWO  Tutorial 3 -  Maze Follower
 
 ## Tutorial Goal
 
@@ -94,5 +94,10 @@ The principle for this step is based on 3 facts:
 * 2) The dimensions of the maze are known (16x16 squares - positions 0 to 15); 
 * 3)The robot starting point and maze layout are known (0,0).
 
+<img width="306" alt="tutorial3_p1_15" src="https://user-images.githubusercontent.com/42267719/45520690-6fa5d200-b7b2-11e8-98d2-bc400732bc12.png">
 
+Knowing the dimensions it is possible to save the information about the maze in the form of a table with corresponding values to where walls are as shown in step 12.
 
+![tutorial3_p1_16](https://user-images.githubusercontent.com/42267719/45520692-73395900-b7b2-11e8-88c4-d30ef75a4af9.png)
+
+**Step 14:** Control function - generic. Following the same principles explained in Tutorial 2 (including increasing the speed in a stretch).

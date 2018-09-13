@@ -119,9 +119,11 @@ The difference from the line Follower 1, are:
 **Setp 2:** Follow the steps in section 2.
 
 **Step 3:** Adapt the sensor information, to use the layout of the 2 lines (2 lines x 6 sensors) - Import both sensor lines information.
+
 ![tutorial2_23](https://user-images.githubusercontent.com/42267719/45517380-e25c8080-b7a5-11e8-8f2a-f177ece4d510.png)
 
 **Step 4:** Adapt the sensor information, to use the layout of the 2 lines (2 lines x 6 sensors) - Calculating a new mean value for the sensors and V1 and V2 speed.
+
 <img width="556" alt="tutorial2_24" src="https://user-images.githubusercontent.com/42267719/45517383-e6889e00-b7a5-11e8-96f9-9d90e55426bb.png">
 ![tutorial2_25](https://user-images.githubusercontent.com/42267719/45517433-061fc680-b7a6-11e8-91fa-b3f9323c3347.png)
 

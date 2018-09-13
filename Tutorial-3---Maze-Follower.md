@@ -60,6 +60,8 @@ This state sets the robot to follow the left wall, focusing mainly on the measur
 This state is for allowing the robot to adjust its actual distance (d) to the specified distance to the wall (see figure below).
 This state is for allowing the robot to adjust its actual distance (d) to the specified distance to the wall (see figure below).
 
+![tutorial3_p1_7](https://user-images.githubusercontent.com/42267719/45520868-45084900-b7b3-11e8-9adb-b6fc66dd0df5.PNG)
+
 **Step 8:** State 3 - Rotate
 The rotation state is supported by the Orientation function (Step 12), which defines which way the robot will rotate in relation to the orientation and obstacles (wall) detected.
 ![tutorial3_p1_8](https://user-images.githubusercontent.com/42267719/45520446-62d4ae80-b7b1-11e8-9585-58a11adf4a74.png)

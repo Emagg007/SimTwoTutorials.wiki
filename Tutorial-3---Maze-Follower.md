@@ -92,9 +92,9 @@ The maze walls for each cell are assigned a number, according to the orientation
 
 **Step 13:** Building the maze map 
 The principle for this step is based on 3 facts: 
-* 1) The maze can be thought of as a sheet (see figure below)
-* 2) The dimensions of the maze are known (16x16 squares - positions 0 to 15); 
-* 3)The robot starting point and maze layout are known (0,0).
+1. The maze can be thought of as a sheet (see figure below)
+1. The dimensions of the maze are known (16x16 squares - positions 0 to 15); 
+1. The robot starting point and maze layout are known (0,0).
 
 <img width="306" alt="tutorial3_p1_15" src="https://user-images.githubusercontent.com/42267719/45520690-6fa5d200-b7b2-11e8-98d2-bc400732bc12.png">
 
